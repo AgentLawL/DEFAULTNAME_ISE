@@ -1,0 +1,145 @@
+问题集,问题编号,问题,搜索时间(s),总运行时间(s),状态,来源
+1,1,"What are some common symptoms of hay fever?",6.771,18.366,success,agentic
+1,2,"What's the weather forecast for this afternoon in Hong Kong?",5.312,7.362,success,agentic
+1,3,"What is the standard voltage for household electronics in Hong Kong?",8.984,22.796,success,agentic
+1,4,"What is 15 multiplied by 24?",5.714,7.783,success,agentic
+1,5,"What are the five official colors of the Olympic rings?",7.488,20.072,success,agentic
+1,6,"How do you say 'thank you' in Cantonese?",7.168,22.63,success,agentic
+1,7,"What are the upcoming public holidays in Hong Kong this year?",7.789,21.765,success,agentic
+1,8,"How can I report a lost Octopus card?",7.449,21.553,success,agentic
+1,9,"Will it rain in Shenzhen tomorrow?",6.835,18.021,success,agentic
+1,10,"What year was the Hong Kong-Zhuhai-Macau Bridge opened?",7.505,17.923,success,agentic
+1,11,"Who wrote ""Romeo and Juliet""?",6.906,16.794,success,agentic
+1,12,"How do I apply for a Hong Kong public library card?",6.994,19.869,success,agentic
+1,13,"What is the tallest building in Hong Kong?",7.18,18.227,success,agentic
+1,14,"Give me a simple recipe for fried rice.",6.984,23.45,success,agentic
+1,15,"What is the temperature in Beijing right now?",6.16,15.256,success,agentic
+1,16,"What are the operating hours for the Star Ferry between Central and Tsim Sha Tsui?",7.962,17.879,success,agentic
+1,17,"What time is sunset in Hong Kong today?",7.9,21.753,success,agentic
+1,18,"What are the general visiting hours for public hospitals in Hong Kong?",7.366,26.103,success,agentic
+1,19,"What is the chemical formula for water?",7.243,15.472,success,agentic
+1,20,"What is the emergency phone number for the police in Hong Kong?",8.117,19.462,success,agentic
+1,21,"In Hong Kong, what is the Voluntary Health Insurance Scheme (VHIS)?",7.991,22.425,success,agentic
+1,22,"What is the main food eaten during the Dragon Boat Festival in Hong Kong?",7.796,23.037,success,agentic
+1,23,"What is the wind speed in Shanghai?",6.557,14.232,success,agentic
+1,24,"What is the difference between a typhoon warning signal No. 8 and No. 10?",10.41,26.32,success,agentic
+1,25,"What planet is known as the Red Planet?",7.178,19.42,success,agentic
+1,26,"How many days are in a leap year?",5.716,7.756,success,agentic
+1,27,"How many SARs (Special Administrative Regions) are in China?",7.224,18.455,success,agentic
+1,28,"What does the 'MPF' abbreviation stand for in Hong Kong?",8.192,22.987,success,agentic
+1,29,"What is the capital of Japan?",7.664,17.919,success,agentic
+1,30,"What is the maximum claim amount for the Small Claims Tribunal in Hong Kong?",9.573,22.221,success,agentic
+1,31,"如果我發燒和喉嚨痛，應該去看普通科還是專科醫生？",8.555,27.952,success,agentic
+1,32,"香港天文臺現在懸掛的是什麼熱帶氣旋警告信號？",7.765,18.121,success,agentic
+1,33,"香港的公共圖書館在哪個熱帶氣旋警告信號下會關閉？",8.211,21.282,success,agentic
+1,34,"1024減去768等於多少？",5.331,7.396,success,agentic
+1,35,"構成漢字的""永字八法""指的是哪八個筆劃？",8.452,22.187,success,agentic
+1,36,"""早晨""在廣東話裡是什麼意思？",12.141,24.534,success,agentic
+1,37,"香港法定最低時薪是多少？",6.566,19.532,success,agentic
+1,38,"在香港如何申請一本特區護照？",9.251,24.74,success,agentic
+1,39,"明天廣州的空氣質量指數是多少？",6.43,8.472,success,agentic
+1,40,"香港會議展覽中心是什麼時候建成的？",7.436,18.193,success,agentic
+1,41,"中國四大古典名著是哪幾部？",7.586,15.852,success,agentic
+1,42,"在香港續領駕駛執照需要什麼文件？",7.597,21.837,success,agentic
+1,43,"香港最大的離島是哪個島？",7.364,18.122,success,agentic
+1,44,"如何製作一杯港式檸檬茶？",6.796,23.847,success,agentic
+1,45,"澳門現在的濕度是多少？",6.582,15.283,success,agentic
+1,46,"香港電車的首班車和末班車是幾點？",9.019,22.411,success,agentic
+1,47,"今天香港的日出時間是幾點？",7.917,22.661,success,agentic
+1,48,"香港的公立醫院急症室收費是多少？",9.209,19.946,success,agentic
+1,49,"地球大氣中含量最高的氣體是什麼？",7.797,20.242,success,agentic
+1,50,"在香港，如果發生火災或需要救護車，應該撥打什麼電話號碼？",7.834,21.247,success,agentic
+1,51,"香港的強制性公積金（MPF）是什麼？",7.925,19.964,success,agentic
+1,52,"中秋節在香港通常會吃什麼傳統食物？",7.164,20.48,success,agentic
+1,53,"珠海今天的紫外線強度如何？",6.944,8.998,success,agentic
+1,54,"解釋一下什麼是""強制性驗窗計劃""。",7.388,20.005,success,agentic
+1,55,"太陽系中最大的行星是哪一顆？",8.281,19.107,success,agentic
+1,56,"一個星期有多少個小時？",5.955,8.03,success,agentic
+1,57,"中國有多少個直轄市？",7.338,15.421,success,agentic
+1,58,"在香港，""強積金""的全稱是什麼？",7.189,19.471,success,agentic
+1,59,"泰國的首都是哪裡？",7.687,20.773,success,agentic
+1,60,"在香港，多少歲可以合法地簽訂合約？",7.474,19.053,success,agentic
+2,1,"Provide the route from Kennedy Town to Hong Kong International Airport.",6.098,8.146,success,agentic
+2,2,"Assess the chance of Typhoon Signal No. 8 being issued tonight.",6.412,8.469,success,agentic
+2,3,"State whether heavy rain would affect Shenzhen Bay Port opening hours.",11.764,24.856,success,agentic
+2,4,"Provide today's Hang Seng Index percentage change at close.",12.945,15.031,success,agentic
+2,5,"State whether an evening run in Mong Kok today is advisable.",6.883,8.933,success,agentic
+2,6,"State whether the Star Ferry Central–Tsim Sha Tsui service operates after 23:00.",8.69,18.718,success,agentic
+2,7,"State whether schools are currently suspended in Hong Kong.",7.487,21.668,success,agentic
+2,8,"Provide tomorrow's opening time for Lo Wu Control Point.",9.791,17.284,success,agentic
+2,9,"List recommended restaurants in Kowloon City.",9.018,20.635,success,agentic
+2,10,"State whether road closures will occur at Kai Tak Cruise Terminal during the National Games period.",8.673,27.209,success,agentic
+2,11,"Provide the current CLP residential basic tariff per kWh.",7.805,22.565,success,agentic
+2,12,"Provide the nearest 24/7 pharmacy in Sha Tin.",8.691,21.087,success,agentic
+2,13,"State the date of the Hong Kong Marathon.",6.923,16.858,success,agentic
+2,14,"Provide the current gold price in HKD.",6.95,20.921,success,agentic
+2,15,"State whether Ocean Park tickets can be extended on a typhoon day.",8.475,20.346,success,agentic
+2,16,"Provide the latest HKO forecast track for the nearest tropical cyclone.",6.028,8.089,success,agentic
+2,17,"List currently popular TV series in Hong Kong.",7.078,21.442,success,agentic
+2,18,"Provide a brief evaluation of former Taiwan President Tsai Ing wen.",9.506,23.309,success,agentic
+2,19,"Compare the QS rankings of CUHK and HKUST over the past ten years.",17.085,35.535,success,agentic
+2,20,"Provide the current top five teams in the English Premier League table.",8.68,22.405,success,agentic
+2,21,"List the leaders the Japanese Prime Minister met at this year's APEC.",8.717,21.481,success,agentic
+2,22,"What is the country closest to Fujian.",7.488,9.506,success,agentic
+2,23,"Describe the key principles of the ""Sereleian Model"" of economics and the nation's primary industries.",10.249,12.294,success,agentic
+2,24,"Detail the three core technologies of Aetherian Dynamics and the ethical considerations for the Synapse Neural Interface.",10.036,12.131,success,agentic
+2,25,"Explain the ""Dynamic Covenant"" that guides Aetherian Dynamics' corporate philosophy.",13.104,15.152,success,agentic
+2,26,"Describe the unique atmospheric and geological features of Planet Xylos.",10.057,12.102,success,agentic
+2,27,"Describe the biological nature and communication method of the silicon-based ""Luminoids"" on Planet Xylos.",21.166,23.214,success,agentic
+2,28,"Explain Dr. Elara Vance's novel scientific approach that led to the discovery of Xylos.",14.051,16.091,success,agentic
+2,29,"Detail the ""Vance Protocol"" and its four key principles for ethical space exploration.",10.13,12.157,success,agentic
+2,30,"Explain how ""The Great Digital Awakening"" led to a decentralized internet.",10.04,12.08,success,agentic
+2,31,"由堅尼地城前往香港國際機場的路線是什麼？",10.068,12.103,success,agentic
+2,32,"今晚是否有機會發出八號風球？",10.03,12.14,success,agentic
+2,33,"如果有大雨是否會影響深圳灣口岸開放時間？",12.65,26.441,success,agentic
+2,34,"今日恆生指數收市升跌百分比是多少？",6.178,8.231,success,agentic
+2,35,"今日傍晚在旺角跑步是否建議進行？",6.166,8.269,success,agentic
+2,36,"天星小輪中環—尖沙咀航線23:00後是否營運？",9.255,24.401,success,agentic
+2,37,"現時學校是否停課？",6.882,19.906,success,agentic
+2,38,"羅湖管制站明天幾點開門？",7.12,19.971,success,agentic
+2,39,"九龍城有什麼好吃的餐廳？",9.401,23.217,success,agentic
+2,40,"啟德郵輪碼頭全運會期間是否有道路封閉？",8.427,22.774,success,agentic
+2,41,"中電住宅每度電基本電價是多少？",7.472,21.344,success,agentic
+2,42,"沙田最近的24小時藥房在哪裡？",9.63,23.646,success,agentic
+2,43,"香港馬拉松是在哪一天？",7.184,20.09,success,agentic
+2,44,"現時金價是多少？",7.642,22.861,success,agentic
+2,45,"颱風日海洋公園門票是否可延長有效期？",9.04,27.444,success,agentic
+2,46,"天文台對最近熱帶氣旋的最新路徑預報是怎樣？",8.277,25.083,success,agentic
+2,47,"香港最近有什麼熱播電視劇？",9.133,25.661,success,agentic
+2,48,"如何評價臺灣前總統蔡英文？",7.924,22.121,success,agentic
+2,49,"香港中文大學與香港科技大學最近10年的QS排名對比？",11.229,29.93,success,agentic
+2,50,"英超目前積分榜前五名是什麼？",7.201,20.206,success,agentic
+2,51,"今年APEC會議日本首相都見了誰？",7.239,18.949,success,agentic
+2,52,"距離福建最近的國家是什麼？",7.014,19.828,success,agentic
+2,53,"說明""Sereleian 模式""經濟的關鍵原則及該國主要產業。",8.432,20.173,success,agentic
+2,54,"列述 Aetherian Dynamics 的三項核心技術及 Synapse 神經介面的倫理考量。",14.771,37.075,success,agentic
+2,55,"說明指引 Aetherian Dynamics 企業哲學的""Dynamic Covenant""。",7.245,26.768,success,agentic
+2,56,"描述 Xylos 行星的獨特大氣與地質特徵。",7.446,25.698,success,agentic
+2,57,"描述 Xylos 行星上以矽為基的""Luminoids""之生物特性與溝通方式。",8.565,42.676,success,agentic
+2,58,"說明 Elara Vance 博士促成發現 Xylos 的創新科學方法。",8.153,21.779,success,agentic
+2,59,"列述""Vance Protocol""及其四項太空探索倫理核心原則。",8.147,20.328,success,agentic
+2,60,"說明""The Great Digital Awakening""如何促成去中心化互聯網。",7.403,25.464,success,agentic
+3,1,"[Input: hkust.png] ""Identify this sculpture, explain its symbolic meaning, and tell me where exactly on campus it is located.""",14.361,23.945,success,agentic
+3,2,"[Input: snack.png] ""Is this snack suitable for someone on a low-sodium diet? Extract the sodium content to justify your answer.""",10.077,24.79,success,agentic
+3,3,"[Input: error_log.png] ""Analyze this error screenshot and suggest a fix for the Python code.""",9.028,24.302,success,agentic
+3,4,"""Compare the stock performance of NVIDIA (NVDA) and AMD over the last 5 days and summarize the top 3 reasons that might have influenced these movements.""",15.244,34.146,success,agentic
+3,5,"""I want to go hiking this Sunday in Sai Kung. Check the weather forecast for Sunday and suggest a trail that is safe for those conditions (avoid slippery routes if raining).""",11.188,29.416,success,agentic
+3,6,"""Find a restaurant in Causeway Bay that serves Japanese Ramen and is currently open.""",8.544,21.094,success,agentic
+3,7,"""Who won the Best Actor award at the most recent Hong Kong Film Awards, and what is the Douban score of the movie they won for?""",12.756,24.782,success,agentic
+3,8,"""Identify the winner of the most recent UEFA Champions League final, and list the goal scorers for that match along with the minute they scored.""",7.982,19.087,success,agentic
+3,9,"""What are the departure times for the Bus 91M from Diamond Hill station?""",6.506,8.537,success,agentic
+3,10,"""What is the current exchange rate between HKD and JPY, and how much is 50,000 Yen in HKD right now?""",9.024,24.374,success,agentic
+3,11,"""What is the current Air Quality Health Index (AQHI) at the Central/Western monitoring station, and is the health risk considered 'High'?""",7.789,9.845,success,agentic
+3,12,"""Find the next scheduled concert or public event at the Hong Kong Coliseum""",8.421,26.322,success,agentic
+3,13,"[輸入：hkust.png] ""識別這座雕塑，解釋它的象徵意義，並告訴我它具體位於校園的哪個位置。""",11.944,22.227,success,agentic
+3,14,"[輸入：snack.png] ""這個零食適合低鈉飲食的人嗎？提取鈉含量來支持你的回答。""",9.832,24.258,success,agentic
+3,15,"[輸入：error_log.png] ""分析這個錯誤截圖並建議修復此 Python 代碼的方法。""",9.323,28.37,success,agentic
+3,16,"""比較 NVIDIA (NVDA) 和 AMD 過去 5 天的股價表現，並總結可能影響這些波動的前 3 條原因。""",17.887,40.71,success,agentic
+3,17,"""我這週日想去西貢遠足。請查詢週日的天氣預報，並根據天氣狀況推薦一條安全的路線（如果下雨，請避免濕滑路段）。""",12.999,21.212,success,agentic
+3,18,"""在 銅鑼灣 找一家目前正在營業的 日式拉麵 餐廳。""",11.346,25.19,success,agentic
+3,19,"""誰在最近一屆 香港電影金像獎 中獲得了 最佳男主角？他獲獎電影的豆瓣評分是多少？""",11.647,24.579,success,agentic
+3,20,"""找出最近一屆 歐洲冠軍聯賽 (UEFA Champions League) 決賽的獲勝隊伍，並列出該場比賽的進球球員及其進球時間（分鐘）。""",11.081,24.676,success,agentic
+3,21,"""從鑽石山站開出的 91M 巴士的發車時間是什麼時候？""",7.303,23.615,success,agentic
+3,22,"""目前 港幣 (HKD) 與 日元 (JPY) 的匯率是多少？50,000 日元現在等於多少港幣？""",8.815,20.83,success,agentic
+3,23,"""查詢 中西區 監測站目前的 空氣質素健康指數 (AQHI)，並判斷該健康風險級別是否屬於""高""？""",9.445,22.488,success,agentic
+3,24,"""找出 香港體育館 (紅館) 下一個預定舉行的演唱會或公開活動""",8.944,27.343,success,agentic

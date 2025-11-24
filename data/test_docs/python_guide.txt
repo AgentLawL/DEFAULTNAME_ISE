@@ -1,0 +1,9 @@
+Python Best Practices Guide
+
+1. Use type hints for function parameters and return values
+2. Follow PEP 8 style guidelines for consistent formatting
+3. Write docstrings for all public functions and classes
+4. Use list comprehensions for simple transformations
+5. Prefer f-strings for string formatting
+6. Handle exceptions explicitly - avoid bare except clauses
+7. Use context managers (with statement) for resource management

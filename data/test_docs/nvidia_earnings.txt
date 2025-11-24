@@ -1,0 +1,9 @@
+NVIDIA Q3 2024 Earnings Report
+
+NVIDIA Corporation reported record revenue of $18.12 billion for Q3 2024,
+up 206% year-over-year. Data Center revenue reached $14.51 billion,
+driven by strong demand for AI computing platforms.
+
+The company's Hopper architecture GPUs continue to see exceptional demand
+from cloud providers and enterprises deploying generative AI applications.
+CEO Jensen Huang stated that AI is transforming every industry.

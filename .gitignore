@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# API Keys & Secrets (CRITICAL: Never commit these)
+.env
+*_key.txt
+secrets/
+
+# Data & Uploads
+data/uploads/*
+data/chroma/*
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+Perplexica/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+test_claude_models.sh
+test_claude_api.py
+CLAUDE_API_DIAGNOSIS.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AI assistant
+.Claude/
+
+

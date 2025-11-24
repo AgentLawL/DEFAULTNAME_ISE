@@ -1,0 +1,62 @@
+Provide the route from Kennedy Town to Hong Kong International Airport.
+Assess the chance of Typhoon Signal No. 8 being issued tonight.
+State whether heavy rain would affect Shenzhen Bay Port opening hours.
+Provide today's Hang Seng Index percentage change at close.
+State whether an evening run in Mong Kok today is advisable.
+State whether the Star Ferry Central–Tsim Sha Tsui service operates after 23:00.
+State whether schools are currently suspended in Hong Kong.
+Provide tomorrow's opening time for Lo Wu Control Point.
+List recommended restaurants in Kowloon City.
+State whether road closures will occur at Kai Tak Cruise Terminal during the National Games period.
+Provide the current CLP residential basic tariff per kWh.
+Provide the nearest 24/7 pharmacy in Sha Tin.
+State the date of the Hong Kong Marathon.
+Provide the current gold price in HKD.
+State whether Ocean Park tickets can be extended on a typhoon day.
+Provide the latest HKO forecast track for the nearest tropical cyclone.
+List currently popular TV series in Hong Kong.
+Provide a brief evaluation of former Taiwan President Tsai Ing wen.
+Compare the QS rankings of CUHK and HKUST over the past ten years.
+Provide the current top five teams in the English Premier League table.
+List the leaders the Japanese Prime Minister met at this year's APEC.
+What is the country closest to Fujian.
+Describe the key principles of the "Sereleian Model" of economics and the nation's primary industries.
+Detail the three core technologies of Aetherian Dynamics and the ethical considerations for the Synapse Neural Interface.
+Explain the "Dynamic Covenant" that guides Aetherian Dynamics' corporate philosophy.
+Describe the unique atmospheric and geological features of Planet Xylos.
+Describe the biological nature and communication method of the silicon-based "Luminoids" on Planet Xylos.
+Explain Dr. Elara Vance's novel scientific approach that led to the discovery of Xylos.
+Detail the "Vance Protocol" and its four key principles for ethical space exploration.
+Explain how "The Great Digital Awakening" led to a decentralized internet.
+由堅尼地城前往香港國際機場的路線是什麼？
+今晚是否有機會發出八號風球？
+如果有大雨是否會影響深圳灣口岸開放時間？
+今日恆生指數收市升跌百分比是多少？
+今日傍晚在旺角跑步是否建議進行？
+天星小輪中環—尖沙咀航線23:00後是否營運？
+現時學校是否停課？
+羅湖管制站明天幾點開門？
+九龍城有什麼好吃的餐廳？
+啟德郵輪碼頭全運會期間是否有道路封閉？
+中電住宅每度電基本電價是多少？
+沙田最近的24小時藥房在哪裡？
+香港馬拉松是在哪一天？
+現時金價是多少？
+颱風日海洋公園門票是否可延長有效期？
+天文台對最近熱帶氣旋的最新路徑預報是怎樣？
+香港最近有什麼熱播電視劇？
+如何評價臺灣前總統蔡英文？
+香港中文大學與香港科技大學最近10年的QS排名對比？
+英超目前積分榜前五名是什麼？
+今年APEC會議日本首相都見了誰？
+距離福建最近的國家是什麼？
+說明"Sereleian 模式"經濟的關鍵原則及該國主要產業。
+列述 Aetherian Dynamics 的三項核心技術及 Synapse 神經介面的倫理考量。
+說明指引 Aetherian Dynamics 企業哲學的"Dynamic Covenant"。
+描述 Xylos 行星的獨特大氣與地質特徵。
+描述 Xylos 行星上以矽為基的"Luminoids"之生物特性與溝通方式。
+說明 Elara Vance 博士促成發現 Xylos 的創新科學方法。
+列述"Vance Protocol"及其四項太空探索倫理核心原則。
+說明"The Great Digital Awakening"如何促成去中心化互聯網。
+
+

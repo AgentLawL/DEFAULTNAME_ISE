@@ -1,0 +1,38 @@
+# FastAPI Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# LLM & RAG
+langchain==0.1.6
+langchain-community==0.0.19
+sentence-transformers==2.3.1
+
+# Vector Store
+chromadb==0.4.22
+
+# Reranking (CrossEncoder is part of sentence-transformers)
+# No separate package needed - included in sentence-transformers
+
+# Document Processing
+PyPDF2==3.0.1
+Pillow==10.2.0
+python-docx==1.1.0
+
+# API Calls
+requests==2.31.0
+httpx==0.26.0
+
+# Caching & Performance
+cachetools==5.3.2
+
+# Utilities
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# Web Scraping
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Add Omitted Package
+yfinance

@@ -1,0 +1,21 @@
+services:
+  nlp_ise:
+    build: .
+    container_name: nlp_ise
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data  # Persist Chroma DB and uploads
+    environment:
+      # Optional: Set API keys via environment variables
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY:-YOUR_DEEPSEEK_KEY_HERE}
+      - WEATHER_API_KEY=${WEATHER_API_KEY:-YOUR_WEATHER_KEY}
+      - FINANCE_API_KEY=${FINANCE_API_KEY:-YOUR_FINANCE_KEY}
+      - SERPAPI_KEY=${SERPAPI_KEY:-YOUR_SERPAPI_KEY}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
